@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.6",
-    "tag":  "v4.2.6",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.6",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.6/openode-win-x64.zip",
-    "sha256":  "1b9e7a8f1ccad56de769c5cc3186e77bca11121665c90fe1f439ddd307a398ba",
-    "notes":  "An thong tin ky thuat noi bo (.pyd, Ed25519) khoi giao dien nguoi dung.",
-    "published_at":  "2026-12-12T18:23:06Z"
+    "version":  "4.2.7",
+    "tag":  "v4.2.7",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.7",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.7/openode-win-x64.zip",
+    "sha256":  "0e4e625e25e6597927624739c79758481c43607a2dd83a136b4706237d210682",
+    "notes":  "Goi y nguoi dung doi sang model mien phi khac trong OpenCode khi da thu nhieu IP ma van dinh gioi han.",
+    "published_at":  "2026-12-12T18:39:59Z"
 }
