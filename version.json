@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.4",
-    "tag":  "v4.2.4",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.4",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.4/openode-win-x64.zip",
-    "sha256":  "3d5f15d5f5b31ca5fbe155d6d313ed29b5faae7284f3979f67a0458873e5f385",
-    "notes":  "Bo dong credit o thanh chan trang va chuyen sang muc Thong tin \u0026 Nguon goc rieng (ThanhDH / openhop / Avatar).",
-    "published_at":  "2026-12-12T18:14:55Z"
+    "version":  "4.2.5",
+    "tag":  "v4.2.5",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.5",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.5/openode-win-x64.zip",
+    "sha256":  "b8cbe264aa624113867babe814926ab3c608561973081f48a47d14a9e495aff3",
+    "notes":  "Chi giu thong tin phat trien boi ThanhDH trong muc Thong tin.",
+    "published_at":  "2026-12-12T18:20:43Z"
 }
