@@ -3,7 +3,7 @@
     "tag":  "v4.1.0",
     "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.1.0",
     "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.1.0/openode-win-x64.zip",
-    "sha256":  "e0cd098353cba03d29a22172295ef2d06819cc805b4dfb7bd233847861a6a564",
-    "notes":  "Initial openode v4.1.0 custom build (no ads, Vietnamese UI, license gate).",
-    "published_at":  "2026-12-12T17:00:46Z"
+    "sha256":  "525511e8e7c01db8a51be2eb5d11bc963e050d48c4eb8b19db04942326827149",
+    "notes":  "Initial openode v4.1.0 custom build (no ads, Vietnamese UI, license gate, seamless folder upgrade).",
+    "published_at":  "2026-12-12T17:15:05Z"
 }
