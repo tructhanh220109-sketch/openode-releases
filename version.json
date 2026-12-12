@@ -1,9 +1,9 @@
 {
-    "version":  "4.1.0",
-    "tag":  "v4.1.0",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.1.0",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.1.0/openode-win-x64.zip",
-    "sha256":  "525511e8e7c01db8a51be2eb5d11bc963e050d48c4eb8b19db04942326827149",
-    "notes":  "Initial openode v4.1.0 custom build (no ads, Vietnamese UI, license gate, seamless folder upgrade).",
-    "published_at":  "2026-12-12T17:15:05Z"
+    "version":  "4.2.0",
+    "tag":  "v4.2.0",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.0",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.0/openode-win-x64.zip",
+    "sha256":  "f024692c6ba8637769d3a33eb92670f0b3f32c39ff0dfb58b4fe92318ae0fa60",
+    "notes":  "v4.2.0 Aurora Shell UI: giao dien sidebar moi hoan toan, truc quan va de su dung hon.",
+    "published_at":  "2026-12-12T17:25:23Z"
 }
