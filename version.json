@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.3",
-    "tag":  "v4.2.3",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.3",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.3/openode-win-x64.zip",
-    "sha256":  "35604d1c5db2edde66b333503db44cd9614515f2d85dc35252dd87795f5a69fc",
-    "notes":  "Thoat openode (o khay he thong hoac trong app) se dung toan bo tien trinh nen lien quan va go proxy tam thoi de co the xoa/di chuyen thu muc ngay.",
-    "published_at":  "2026-12-12T18:07:36Z"
+    "version":  "4.2.4",
+    "tag":  "v4.2.4",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.4",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.4/openode-win-x64.zip",
+    "sha256":  "3d5f15d5f5b31ca5fbe155d6d313ed29b5faae7284f3979f67a0458873e5f385",
+    "notes":  "Bo dong credit o thanh chan trang va chuyen sang muc Thong tin \u0026 Nguon goc rieng (ThanhDH / openhop / Avatar).",
+    "published_at":  "2026-12-12T18:14:55Z"
 }
