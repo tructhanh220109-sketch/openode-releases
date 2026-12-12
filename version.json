@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.5",
-    "tag":  "v4.2.5",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.5",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.5/openode-win-x64.zip",
-    "sha256":  "b8cbe264aa624113867babe814926ab3c608561973081f48a47d14a9e495aff3",
-    "notes":  "Chi giu thong tin phat trien boi ThanhDH trong muc Thong tin.",
-    "published_at":  "2026-12-12T18:20:43Z"
+    "version":  "4.2.6",
+    "tag":  "v4.2.6",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.6",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.6/openode-win-x64.zip",
+    "sha256":  "1b9e7a8f1ccad56de769c5cc3186e77bca11121665c90fe1f439ddd307a398ba",
+    "notes":  "An thong tin ky thuat noi bo (.pyd, Ed25519) khoi giao dien nguoi dung.",
+    "published_at":  "2026-12-12T18:23:06Z"
 }
