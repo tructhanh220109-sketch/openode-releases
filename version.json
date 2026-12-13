@@ -1,9 +1,9 @@
 {
-    "version":  "4.3.3",
-    "tag":  "v4.3.3",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.3",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.3/openode-win-x64.zip",
-    "sha256":  "971e09edefd55763c24713af31adf7b97af20b8daa3c2facbc850bba65eaf257",
-    "notes":  "Thoat tu khay he thong (Quit openode) dung sach toan bo tien trinh con, WebView2 va worker ngam (v4.3.3)",
-    "published_at":  "2026-12-13T13:39:52Z"
+    "version":  "4.3.4",
+    "tag":  "v4.3.4",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.4",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.4/openode-win-x64.zip",
+    "sha256":  "76d80e07d6ac3248dfbe104bcaa9d0841d5120d89f5e0830b17e12c959041abd",
+    "notes":  "Sua CSS [hidden] tren nut Activate Key va gon lai giao dien modal ban quyen khi da kich hoat (v4.3.4)",
+    "published_at":  "2026-12-13T14:42:09Z"
 }
