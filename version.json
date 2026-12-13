@@ -1,9 +1,9 @@
 {
-    "version":  "4.3.4",
-    "tag":  "v4.3.4",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.4",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.4/openode-win-x64.zip",
-    "sha256":  "76d80e07d6ac3248dfbe104bcaa9d0841d5120d89f5e0830b17e12c959041abd",
-    "notes":  "Sua CSS [hidden] tren nut Activate Key va gon lai giao dien modal ban quyen khi da kich hoat (v4.3.4)",
-    "published_at":  "2026-12-13T14:42:09Z"
+    "version":  "4.3.5",
+    "tag":  "v4.3.5",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.5",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.5/openode-win-x64.zip",
+    "sha256":  "955fccbc5935f643e62c03a375176223e300474936cefb56c9de9c31dbf2eba0",
+    "notes":  "Bug fixes and improvements.",
+    "published_at":  "2026-12-13T14:55:44Z"
 }
