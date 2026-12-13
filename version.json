@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.7",
-    "tag":  "v4.2.7",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.7",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.7/openode-win-x64.zip",
-    "sha256":  "0e4e625e25e6597927624739c79758481c43607a2dd83a136b4706237d210682",
-    "notes":  "Goi y nguoi dung doi sang model mien phi khac trong OpenCode khi da thu nhieu IP ma van dinh gioi han.",
-    "published_at":  "2026-12-12T18:39:59Z"
+    "version":  "4.2.8",
+    "tag":  "v4.2.8",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.8",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.8/openode-win-x64.zip",
+    "sha256":  "e6c1584bd58b5a37d4c44038479fae15dbb461822bb18eb4c2f871e5c2b061ca",
+    "notes":  "Ho tro Proton VPN Free rieng: hien thi ro Proton VPN Free (WireGuard), ho tro nhap file .zip, nut Doi server va xoay may chu 1 bam tu hop_now.",
+    "published_at":  "2026-12-13T04:26:57Z"
 }
