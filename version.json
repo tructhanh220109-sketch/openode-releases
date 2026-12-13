@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.14",
-    "tag":  "v4.2.14",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.14",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.14/openode-win-x64.zip",
-    "sha256":  "a66ac6e48414beee9b1a01aea623d8dea671c5e9ca9122f976b42c6847d3d0bb",
-    "notes":  "Bo qua probe trung 3 lan khi server Proton moi da het luot va dong bo IP hien thi ngay khi doi server.",
-    "published_at":  "2026-12-13T06:09:33Z"
+    "version":  "4.2.15",
+    "tag":  "v4.2.15",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.15",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.15/openode-win-x64.zip",
+    "sha256":  "834f3b39e39e1ec0def71d28e61cba95ba1423fd033e0012bbed5823497ad540",
+    "notes":  "Them che do Uu tien IP nha truoc (Direct-first): dung het suat sach IP nha roi tu dong chuyen chuoi du phong Proton VPN Free -\u003e Cloudflare WARP -\u003e Tor va tu reset moi ngay.",
+    "published_at":  "2026-12-13T06:26:48Z"
 }
