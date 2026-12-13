@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.11",
-    "tag":  "v4.2.11",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.11",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.11/openode-win-x64.zip",
-    "sha256":  "6fbb50fa25e92f324a6b458d13f424a7f2ada8a365905b30fe36d7812395df22",
-    "notes":  "Dong bo tab ket noi khi tu chuyen sang Tor/WARP va sua co --archived trong ip_probe cho OpenCode 2.1.4.",
-    "published_at":  "2026-12-13T05:06:38Z"
+    "version":  "4.2.12",
+    "tag":  "v4.2.12",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.12",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.12/openode-win-x64.zip",
+    "sha256":  "02339879fc80b5b5f837068d4707e98633fddc3cd661c02ad3bb2cdf1a9ca478",
+    "notes":  "Sua loi file filter (*.conf; *.zip) khi bam Them tep trong tab Proton VPN Free.",
+    "published_at":  "2026-12-13T05:37:08Z"
 }
