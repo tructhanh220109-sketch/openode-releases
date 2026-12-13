@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.13",
-    "tag":  "v4.2.13",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.13",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.13/openode-win-x64.zip",
-    "sha256":  "5b02e8c75c6128ba4b4d25c803ee1214ca6baa83c8ad02bbdc9f5d17cd002c09",
-    "notes":  "Bat tu dong doi server Proton VPN Free khi het luot, danh dau server da het luot tren UI va them nut Xoa dau het luot.",
-    "published_at":  "2026-12-13T05:54:02Z"
+    "version":  "4.2.14",
+    "tag":  "v4.2.14",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.14",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.14/openode-win-x64.zip",
+    "sha256":  "a66ac6e48414beee9b1a01aea623d8dea671c5e9ca9122f976b42c6847d3d0bb",
+    "notes":  "Bo qua probe trung 3 lan khi server Proton moi da het luot va dong bo IP hien thi ngay khi doi server.",
+    "published_at":  "2026-12-13T06:09:33Z"
 }
