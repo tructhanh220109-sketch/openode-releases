@@ -1,9 +1,9 @@
 {
-    "version":  "4.3.1",
-    "tag":  "v4.3.1",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.1",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.1/openode-win-x64.zip",
-    "sha256":  "59563cc4c6da1228efbe1b60ee47a2455b114b48040acafe75a0bf04d977b046",
-    "notes":  "Them nut gui yeu cau cap quyen (nhap ten + tin nhan), Admin duyet online la tu mo khoa khong can nhap key",
-    "published_at":  "2026-12-13T12:43:21Z"
+    "version":  "4.3.2",
+    "tag":  "v4.3.2",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.2",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.2/openode-win-x64.zip",
+    "sha256":  "1afe9f6463acee8a4e53cb946175ed23d3d34261314c5f4b3506ef4e2eb6a849",
+    "notes":  "Sua loi thieu module pacing.pyd khi dong goi app_core.pyd (v4.3.2)",
+    "published_at":  "2026-12-13T13:29:23Z"
 }
