@@ -1,9 +1,9 @@
 {
-    "version":  "4.2.9",
-    "tag":  "v4.2.9",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.9",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.9/openode-win-x64.zip",
-    "sha256":  "a71a66644eb1831f3415f82e77de542b9e4597ee678649fb484f68c2e7ad49ee",
-    "notes":  "Dua Proton VPN Free ra tab rieng ngay trong Ket noi mang, sua luoi 2x2 thong ke va cho phep Doi IP truc tiep.",
-    "published_at":  "2026-12-13T04:36:17Z"
+    "version":  "4.2.10",
+    "tag":  "v4.2.10",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.2.10",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.2.10/openode-win-x64.zip",
+    "sha256":  "c5491fe80f7af93e82e099c76b0e673dfcf75a581ff67c439a6692b2767ae0de",
+    "notes":  "Reset bo dem doi IP (vi du 6/6) va lam moi IP hien tai ngay khi chuyen giua WARP, Tor, Proton VPN va Proxy.",
+    "published_at":  "2026-12-13T04:47:47Z"
 }
