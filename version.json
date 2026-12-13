@@ -1,9 +1,9 @@
 {
-    "version":  "4.3.0",
-    "tag":  "v4.3.0",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.0",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.0/openode-win-x64.zip",
-    "sha256":  "d1bccaeb2cdbb0f2a6610246191f2c533892990d64659a93b796becbeaf1c932",
-    "notes":  "Nang cap bao mat ban quyen online Cloudflare D1 + Ed25519 lease, compile app_core.pyd, khoa cheo worker \u0026 chong tua dong ho",
-    "published_at":  "2026-12-13T12:29:22Z"
+    "version":  "4.3.1",
+    "tag":  "v4.3.1",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.3.1",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.3.1/openode-win-x64.zip",
+    "sha256":  "59563cc4c6da1228efbe1b60ee47a2455b114b48040acafe75a0bf04d977b046",
+    "notes":  "Them nut gui yeu cau cap quyen (nhap ten + tin nhan), Admin duyet online la tu mo khoa khong can nhap key",
+    "published_at":  "2026-12-13T12:43:21Z"
 }
