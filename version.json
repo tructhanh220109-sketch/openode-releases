@@ -1,9 +1,9 @@
 {
-    "version":  "4.4.2",
-    "tag":  "v4.4.2",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.2",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.2/openode-win-x64.zip",
-    "sha256":  "9a931b9db0b8a7f1ffac5b568b30f615570f0348e63f8f0b119839aff95a470a",
+    "version":  "4.4.3",
+    "tag":  "v4.4.3",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.3",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.3/openode-win-x64.zip",
+    "sha256":  "32d5e8f5cf62366ad1bcd14104ca4e321d3b30d116fe32b56318842579cc775b",
     "notes":  "Bug fixes and improvements.",
-    "published_at":  "2026-12-14T10:27:41Z"
+    "published_at":  "2026-12-14T10:35:01Z"
 }
