@@ -1,9 +1,9 @@
 {
-    "version":  "4.4.6",
-    "tag":  "v4.4.6",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.6",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.6/openode-win-x64.zip",
-    "sha256":  "dd933df27359ed0d32b960dc29fe6c467df843fd81111f07b1677cb4c4f893d8",
-    "notes":  "Fix auto-resume sending continue to user chat instead of IP test, ~75m rolling reset window, and WireGuard timeout auto-failover",
-    "published_at":  "2026-12-16T07:50:45Z"
+    "version":  "4.4.7",
+    "tag":  "v4.4.7",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.7",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.7/openode-win-x64.zip",
+    "sha256":  "e0c47280d498c44543102b550df5dd63fec6ee6d854f702284cb6569c3675e5c",
+    "notes":  "Auto-detect missing OpenCode App/CLI on launch with confirmation popup and one-click winget installer",
+    "published_at":  "2026-12-16T13:11:50Z"
 }
