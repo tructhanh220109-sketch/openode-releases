@@ -1,9 +1,9 @@
 {
-    "version":  "4.4.7",
-    "tag":  "v4.4.7",
-    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.7",
-    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.7/openode-win-x64.zip",
-    "sha256":  "e0c47280d498c44543102b550df5dd63fec6ee6d854f702284cb6569c3675e5c",
-    "notes":  "Auto-detect missing OpenCode App/CLI on launch with confirmation popup and one-click winget installer",
-    "published_at":  "2026-12-16T13:11:50Z"
+    "version":  "4.4.8",
+    "tag":  "v4.4.8",
+    "url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/tag/v4.4.8",
+    "download_url":  "https://github.com/tructhanh220109-sketch/openode-releases/releases/download/v4.4.8/openode-win-x64.zip",
+    "sha256":  "681c8da5948714234863a863a2d834fcabecc750e688d38030e4f8dedb82bf35",
+    "notes":  "Hien thi thanh tien do \u0026 giai doan tai/cai dat OpenCode Desktop + CLI theo thoi gian thuc.",
+    "published_at":  "2026-12-16T13:28:33Z"
 }
